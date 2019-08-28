@@ -26,5 +26,6 @@ saintytec.com etc.
 
 ## Solutions to the need statement given to us
 The solutions for the need statement given to us are the above machines listed above. However the above listed machines may cost a bit high for small scaled industries. Henceforth we keep in our mind the cost factor, which is the main problem in almost all sort of projects. So let us see some important images and videos related to chocolate wrapping machine.
+![chocolate coin wrapping machine](https://github.com/kennith07/chocolate-making-machine/blob/master/Figure-3-Chocolate-coin-wrapping-machine.jpg)
 
 
