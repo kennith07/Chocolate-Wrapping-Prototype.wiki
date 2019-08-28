@@ -38,6 +38,10 @@ chocolate fold wrapping machine
 
 chocolate foil wrapping machine
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/maxresdefault.jpg)
+
+chocolate bar wrapping machine
+
 
 
 
