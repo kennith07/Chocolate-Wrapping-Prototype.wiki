@@ -34,6 +34,12 @@ Chocolate coin wrapping machine
 
 chocolate fold wrapping machine
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Figure-5-Chocolte-foil-wrapping-machine.jpg)
+
+chocolate foil wrapping machine
+
+
+
 
 
 
