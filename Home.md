@@ -4,6 +4,10 @@ Any chocolate after manufacturing has to be properly packed before reaching the 
 Chocolate wrapping plays a vital role in business related to chocolates. For example the type of wrapping, how attractive is the packing of chocolates also matters a lot.
 So lets see how chocolate wrapping machines are manufactured, what are the important tools, things, etc. are necessary to manufacture chocolate wrapping machine.
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Figure-2-Wrapping-chocolate-in-different-packages.jpg)
+
+Wrapping of chocolates in different packages
+
 ## so lets discuss the existing solutions to the problem. so they are:
 Chocolate Coin Wrapping Machine,
 Chocolate Fold Wrapping Machine,
