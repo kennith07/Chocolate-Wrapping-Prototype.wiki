@@ -46,6 +46,8 @@ chocolate foil wrapping machine
 
 chocolate bar wrapping machine
 
+### The approximate cost of making our chocolate wrapping machine would be around 5000
+
 
 
 
