@@ -30,6 +30,10 @@ The solutions for the need statement given to us are the above machines listed a
   
 Chocolate coin wrapping machine
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Figure-4-Chocolate-fold-wrapping-machine.jpg)
+
+chocolate fold wrapping machine
+
 
 
 
