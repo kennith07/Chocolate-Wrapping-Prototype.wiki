@@ -1,0 +1,29 @@
+                        # ** Pertinent information regarding chocolate wrapping machine **
+## Introduction
+Any chocolate after manufacturing has to be properly packed before reaching the consumer in order to protect it from external world damages. Hence chocolate wrapping plays a very important role in industry.
+Chocolate wrapping plays a vital role in business related to chocolates. For example the type of wrapping, how attractive is the packing of chocolates also matters a lot.
+So lets see how chocolate wrapping machines are manufactured, what are the important tools, things, etc. are necessary to manufacture chocolate wrapping machine.
+
+## so lets discuss the existing solutions to the problem. so they are:
+Chocolate Coin Wrapping Machine,
+Chocolate Fold Wrapping Machine,
+Chocolate Foil Wrapping Machine,
+Chocolate Bar Wrapping Machine,etc.
+
+In order to get the information my team has gone through some of the websites online they are:
+Youtube
+Wikipedia
+saintytec.com etc.
+
+## Components necessary
+|SI.NO.|Components used|Mechanism|
+|------|---------------|---------|
+|01|Motors|To rotate conveyor belt and rollers|
+|02|Cylindrical hollow bars|For support of conveyor belt|
+|03|Belt|To act as conveyor belt|
+|04|Switches/Buttons|To control the machine|
+|05|Heat sealers|to seal the wrapper|
+
+## Solutions to the need statement given to us
+The solutions for the need statement given to us are the above machines listed above. However the above listed machines may cost a bit high for small scaled industries. Henceforth we keep in our mind the cost factor, which is the main problem in almost all sort of projects. So let us see some important images and videos related to chocolate wrapping machine.
+
