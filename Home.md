@@ -10,8 +10,11 @@ Wrapping of chocolates in different packages [1]
 
 ## so lets discuss the existing solutions to the problem. so they are:
 Chocolate Coin Wrapping Machine,[2]
+
 Chocolate Fold Wrapping Machine,[3]
+
 Chocolate Foil Wrapping Machine,[4]
+
 Chocolate Bar Wrapping Machine,etc.[5]
 
 In order to get the information my team has gone through some of the websites online they are:
