@@ -193,6 +193,10 @@ iv. Sensors that can detect the presence of raw materials and wrapping papers.
 
 v. A wrapping system that will accurately wrap and cut the wrapping material around the chocolate bars.
 
+## Stretch banding machine
+
+
+
 ### The approximate cost of making our chocolate wrapping machine would be around 5000
 
 
