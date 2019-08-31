@@ -19,7 +19,6 @@ The existing solutions to the problem of our need statement is different types o
 |----|----------------------------------|
 |01|Chocolate coin wrapping machine|
 |02|Chocolate bar wrapping machine|
-|03|Banding machine|
 |03|Stretch banding machine|
 |04|Fold wrapping machine|
 |05|Over wrapping machine|
