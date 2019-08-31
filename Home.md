@@ -392,6 +392,13 @@ A roll wrapping machine is a wrapping machine which wraps cylindrical products i
 Roll wrapping machines are predominantly used for wrapping biscuits. The machines themselves are similar to overwrapping machines in that the product passes through a sheet of film and the lateral seal is made. From then on a series of folding operations form the end seals. Where roll wrapping machines differ is regarding product handling. Since biscuits are very fragile two unwrapped packs cannot be in contact. The machine is therefore designed to gently guide each individual pack into the machine without touching another.
 ## Pleat wrapping machine
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/pleat%20wrapping%20machine.jpg)
+
+Pleat wrapping machine
+### Working of pleat wrapping machine
+A pleat wrapping machine gathers film around a product and then uses a label to seal the wrap. Pleat wrapping is mostly used for circular or non-rectangular products, such as soap or cheese. Usually, the pack is lifted through the film or paper which is then cut. An “iris” is then used to form the pattern of the pleats before a self-adhesive label is used to seal the pack.
+## L Sealing wrapping machine
+
 
 
 ### The approximate cost of making our chocolate wrapping machine would be around 5000
