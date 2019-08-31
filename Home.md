@@ -208,6 +208,68 @@ Stretch banders are used for distribution packs and are typically used in the ph
 
 ## Fold wrapping machine
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Figure-4-Chocolate-fold-wrapping-machine.jpg)
+
+Fold wrapping machine
+
+### Let us see the working principle of Fold wrapping machine
+This machine automatically wraps chocolates in the form of tablets and parlances of different sizes in the envelope style.
+
+It can wrap the chocolates with one or two films at the same time.
+
+It uses single or backed aluminium to wrap the chocolate with a special outlet group that guarantees a perfect seal.
+### Advantages of the Chocolate Fold Wrapping Machine
+The advantages of using the chocolate fold wrapping machine include:
+
+i. It can be set up for horizontal and random outlets reaching a good number of outlets in a minute.
+
+ii. It is flexible and can easily wrap chocolates of any size using different wrapping materials.
+
+iii. It also has a color mark tracing system that improves the efficiency of the wrapping system.
+
+iv. It is fully automated and therefore more accurate and saves time.
+### Disadvantages of the Chocolate Fold Wrapping Machine
+the main disadvantages of the chocolate foil wrapping machine include:
+
+i. It is expensive to purchase and install the machine in the production line.
+
+ii. It is also big in size thus requiring a considerable floor space for easy installation.
+### Key features of the Chocolate Fold Wrapping Machine
+The machine features different holders with gears that can control the speed of transfer of the folders.
+
+It also features a special adhesive group to reinforce the scale, especially on the horizontal outlet.
+
+Apart from that, most of the machines are fully automatic thus increasing the wrapping efficiency and accuracy.
+
+The automatic system also features an automatic malfunction alarm system to stop the machine in case of a malfunction.
+
+Additionally, the machine allows for customization giving you the chance to determine:
+
+i. The wrapping capacity of the machine
+
+ii. Dimensions in terms of gross weight, size, film width and shape of the products to wrap.
+
+iii. Electrical power unit and the compressed air or pneumatic system.
+### Main Parts of the Chocolate Fold Wrapping Machine
+The main parts of the chocolate fold wrapping machine are:
+
+i. Folder wrapping equipment for convenient wrapping
+
+ii. Adjustable moulds enabling a flexible wrapping system of different chocolate sizes.
+
+iii. Distribution system with a feeder tubes and conveyer belt, motors and gears to control the speed.
+
+iv. Electric sensor system and machine stopping devices that can detect the presence of wrapping materials.
+
+v. Roll holders
+
+vi. Pneumatic system that assists in the pumping of chocolate through the delivery system
+
+vii. Electrical power system
+
+viii. Automatic PLC control system complete with a touch screen.
+## Over wrapping machine
+
 
 
 ### The approximate cost of making our chocolate wrapping machine would be around 5000
