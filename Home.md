@@ -341,6 +341,9 @@ vi. Feeder system that feeds the machine with the chocolate and the wrapping pap
 vii. Automatic printing system
 
 viii. Automatic sensors and alarming system that improves the safety of the machine.
+## Stretch film wrapping machine
+
+
 
 
 ### The approximate cost of making our chocolate wrapping machine would be around 5000
