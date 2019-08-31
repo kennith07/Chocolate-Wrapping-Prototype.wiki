@@ -343,6 +343,13 @@ vii. Automatic printing system
 viii. Automatic sensors and alarming system that improves the safety of the machine.
 ## Stretch film wrapping machine
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/201311201518304062.jpg)
+
+Stretch film wrapping machine
+### Working og stretcg film wrapping machine
+A stretch film wrapping machine is a wrapping machine which pushes a product through a sheet of stretch film, gathers it underneath the pack and then seals it either by using heat or simply crimps the film together forming a seal which can be easily pulled apart.
+
+The main use of this style of machine is for the wrapping of fresh food. None, or only a little, heat is required and by only crimping the film together the pack is easy to open. Fresh meat, vegetables, fruit and ready meals can all be wrapped in this way.
 
 
 
