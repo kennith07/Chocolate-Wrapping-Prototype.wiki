@@ -346,10 +346,22 @@ viii. Automatic sensors and alarming system that improves the safety of the mach
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/201311201518304062.jpg)
 
 Stretch film wrapping machine
-### Working og stretcg film wrapping machine
+### Working of stretch film wrapping machine
 A stretch film wrapping machine is a wrapping machine which pushes a product through a sheet of stretch film, gathers it underneath the pack and then seals it either by using heat or simply crimps the film together forming a seal which can be easily pulled apart.
 
 The main use of this style of machine is for the wrapping of fresh food. None, or only a little, heat is required and by only crimping the film together the pack is easy to open. Fresh meat, vegetables, fruit and ready meals can all be wrapped in this way.
+## Sleeve wrapping machine
+
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Automatic-Sleeve-Sealing-Shrink-Wrapping-Machine-One-Printed-Film-Roll-Wrapper-.jpg)
+
+Sleeve wrapping machine
+### Working of sleeve wrapping machine
+A sleeve wrapping machine is a machine which uses either one or two reels of film to enrobe a product or groups of products with a loose piece of film which is then shrunk tight by the application of heat. The most typical wrapping material is low-density polypropylene in thicknesses from 30 to 120 micron.
+### Sleeve wrapper process
+Sleeve wrappers commonly use two reels of film which are joined to form a web. The product to be wrapped is passed through the web and the film cut and sealed. The product is either conveyed through the film by a conveyor or pushed using a transfer system. Once the sleeve is formed around the product it enters a heat shrink tunnel where the film is then tightly shrunk. Because a band of film is used, the ends of the product are exposed leaving “bull’s eyes” or “bullet holes” exposed. This method of packaging is therefore mainly suited to distribution or transit style packs. However, by using directed airflow it is possible to fully enclose the pack but the resulting presentation is still of poor quality.
+
+Sleeve wrappers typically range from 600 to 1500mm in sealing jaw width, making them suitable for products less than 600mm up to 1500mm wide. Because the film is contained on a roll, the length of the product can be very long, limited only by the method of loading the product and the capacity of the heat shrink tunnel. Speeds of operation vary from manual systems producing 1 or 2 packs per minute up to medium speed systems running at 35 products per minute.
+## Spiral wrapping machine
 
 
 
