@@ -195,6 +195,19 @@ v. A wrapping system that will accurately wrap and cut the wrapping material aro
 
 ## Stretch banding machine
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/S%203015Stretch-banding%20Machine%20-%20Uhlmann.jpg)
+
+Stretch banding machine
+
+### Let us explain the working of stretch banding machine
+A stretch banding machine is a wrapping machine which wraps a band of film tightly around a product or group of products. Polyethene film ranging from 30 to 60 micron is used.
+
+The stretch bander operates in a very similar manner to a sleeve wrapping machine. The biggest difference is that the film is pulled tight around the product before sealing occurs. This means that the product is held tightly without the need for a shrink tunnel after the wrap has taken place.
+
+Stretch banders are used for distribution packs and are typically used in the pharmaceutical industry where a product collator is integrated into the machine. Speeds of up to 30 bundles per minute are possible with the limiting factor being the time it takes to stretch and seal the film. Sealing jaw widths range from 300mm up to 1000mm.
+
+## Fold wrapping machine
+
 
 
 ### The approximate cost of making our chocolate wrapping machine would be around 5000
