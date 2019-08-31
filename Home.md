@@ -10,7 +10,30 @@ The purpose of this article is to look at the broad areas of wrapping and to ide
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Figure-2-Wrapping-chocolate-in-different-packages.jpg)
 
-Wrapping of chocolates in different packages 
+Wrapping of chocolates in different packages
+## Benefits of chocolate wrapping machine 
+The main benefits that you will realize while using the chocolate wrapping machine are:
+i. Low cost of purchasing the machine in consideration to the wide range of applications.
+
+ii. The machine is extremely versatile and has the capability of wrapping products of different shapes and sizes.
+
+It comes complete with two or more sets of part changes.
+
+iii. The machine is user friendly thus making it very easy to operate and maintain.
+
+The controls are easily accessible via the HMI unit and the mechanisms are quite simple to understand.
+
+iv. It has a very low overall running cost with an overload clutch and different sensors at various locations.
+
+The sensors will stop the machine immediately whenever there is a problem thus protecting the integrity of the machine from damage.
+
+v. It is healthy and safe for use due to the presence of safety features such as sensors.
+
+The sensors will detect and stop the machine whenever it detects a problem thus protecting the operator.
+
+vi. It has a very high wrapping capacity, unlike the manual wrapping machines.
+
+vii. It is highly efficient and reliable with a very high precision of wrapping chocolates.
 
 ## so lets discuss the existing solutions to the problem. so they are:
 The existing solutions to the problem of our need statement is different types of chocolate wrapping machines so lets list out them:
@@ -412,7 +435,126 @@ One of the characteristics of L seal shrink wrapping is that the film must be pe
 L sealing machines range from low cost, entry level chamber machines to high speed fully automatic shrink wrappers which owe more in principle to flowrappers than to shrink. These machines can run as fast as 120 packs per minute. Side sealing machines use the same principle as the L sealer but instead of a reciprocating L bar a continuous cutting wheel is employed to make the lateral seal whilst a reciprocating jaw separates the packs as the machine is running.
 
 Of equal importance as the wrapping machine is the shrink tunnel. At higher line speeds a high-quality heat tunnel is essential to ensure shrinking of the film at a high running speed.
+## Stages in chocolate wrapping 
+### Single Stage Primary Wrapping
+It involves wrapping the chocolate in one or two packaging materials in one operation.
 
+You can also identify it as a mono pack.
+
+Also, you can either use a fold wrapping machine or a horizontal flow wrapping machine.
+### Two Stage Primary Wrapping
+The two stage primary wrapping involves the use of two packaging materials.
+
+Apart from that, you will pass the chocolate through two consecutive wrapping steps either as multipacks or mono packs.
+
+To achieve this, you can use a fold wrapping machine to wrap the chocolate.
+### Secondary Wrapping
+Secondary wrapping is the wrapping of chocolate materials that already have a primary wrapper around them.
+
+The main secondary wrapping materials that you can use include:
+
+i. OPP or PP film wrapping material
+
+ii. Cellophane wrapping materials
+
+iii. Paper wrap or a cardboard label
+
+In this case, you can either create a multipack or a mono pack.
+
+The main machines in use are the fold wrapping machines and the horizontal flow wrapping machines.
+### Tertiary Wrapping
+The wrapping process involves placing the wrapped chocolates in open or closed carton trays or display cartons.
+
+You can then seal the cartons with cellophane for extra security of the chocolate.
+
+In this case, you will use a cartoning machine.
+### Final Wrapping
+This is the final stage of packaging before releasing the chocolate for dispatch to different locations.
+
+It involves the use of downstream equipment in the production chain such as shipping pallets or cartons.
+## Let us see how chocolate wrapping machine works
+### Step One: Preparing the Main Ingredients
+In this case, the main ingredients are the chocolate and the wrappers.
+
+In a complete production line, you will find different types of machines performing different functions.
+
+In this case, the chocolate wrapping machine receives complete chocolate from the production line.
+
+At the same time, you will load the chocolate wrappers onto the wrappers hopper.
+
+Ensure that the machine is in proper working condition before switching it on.
+### Step Two: Wrapping the Chocolates
+There are different types of wrappers that you can use in the wrapping process.
+
+The wrapping process also varies and follows different wrapping stages.
+
+In this case, we are going to look at the single stage primary wrapping of chocolates.
+
+As soon as the chocolate reaches the wrapping stage, the machine automatically wraps it into a wrapper.
+
+The wrapper may be in the form of a foil, polythene, or a fold piece of paper.
+### Step Three: Cutting the Chocolates Wrappers
+After wrapping the chocolate, it moves it to the next stage where the machine will cut the wrappers to size.
+
+After that it moves the wrapped chocolates on to the sealing stage.
+### Step Four: Sealing the Chocolate Wrappers
+At this point, the machine will automatically seal the loose ends of the chocolate wrappers.
+
+The sealing may be in form of laser heating, or the use of glue.
+### Step Five: Printing the Chocolate Wrappers
+The wrapping process comes to an end with the decoration of the wrappers.
+
+The printers make different impressions and designs on the wrappers.
+
+It also includes the manufacturing and expiry dates on the wrappers.
+### Step Six: Packaging the Chocolate
+As soon as the wrapping is complete, it is important to inspect the integrity of the wrapper.
+
+The wrappers should have complete seals that are easy to open.
+
+You should also confirm the prints on the wrappers making sure they meet your requirements.
+
+After that, the machine can automatically package them into different cartons.
+## Certification of Chocolate Wrapping Machines
+Before you purchase a chocolate wrapping machine, you have to ensure that it meets the right quality standards.
+
+You can confirm the right quality standards of a chocolate wrapping machine by looking at the certification marks.
+
+Some of the certification marks of quality and conformity include:
+
+|SI.NO.|Certifications|
+|------|--------------|
+|01|CE|
+|02|ISO Certification|
+|03|CO|
+|04|Machine safety directive (MSD)|
+|05|Electromagnetic compatibility certification (EMC)|
+|06|Physical Agents Directive Certification (PAD)|
+|07|Physical Agents Directive Certification (PAD)|
+|08|SGS certification|
+## Uses of Chocolate Wrapping Machine
+You can use a chocolate wrapping machine for the following functions:
+
+i. Wrapping different types of chocolates such as solids, inclusions, wafers and cookies, and other pure types of chocolates.
+
+ii. Provides you with different options for wrapping chocolate such as using foils and folds, single or double stage wrapping.
+
+iii. Packaging the chocolate in different materials after wrapping.
+
+iv. Since the machine is automatic, it is capable of wrapping chocolates within a short period thus saving on time.
+
+v. The machine is flexible and you can easily adjust it to fit different packaging sizes depending on your specifications.
+
+vi. You can also use it to package chocolate of different dimensions in terms of chocolate sizes.
+
+vii. With a complete printing system, you can accurately label the chocolates after wrapping.
+## Conclusion
+Having a chocolate wrapping machine in the chocolate production line will ensure you get the maximum profit.
+
+It is a machine that will add a lot of value to the product package.
+
+The good news is that you can get you’re a custom chocolate wrapping machine at a good cost.
+## Cost estimation
 ### The approximate cost of making our chocolate wrapping machine would be around 5000
 
 
