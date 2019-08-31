@@ -383,6 +383,15 @@ A twist wrapping machine is a wrapping machine which seals the ends of the wrap 
 Twist wrappers are almost exclusively found in the confectionery industry where they are used for the high-speed wrapping of individual sweets. Again, the sheet of film is fed from a reel and the pack is transferred through it. High throughput speeds of over 300 products per minute are possible.
 ## Roll wrapping machine
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/roll%20wrapping%20machine.png)
+
+Roll wrapping machine
+### Working of Roll wrapping machine
+A roll wrapping machine is a wrapping machine which wraps cylindrical products in a series of folding and heat sealing operations using heat sealable film. The film used is primarily polypropylene.
+
+Roll wrapping machines are predominantly used for wrapping biscuits. The machines themselves are similar to overwrapping machines in that the product passes through a sheet of film and the lateral seal is made. From then on a series of folding operations form the end seals. Where roll wrapping machines differ is regarding product handling. Since biscuits are very fragile two unwrapped packs cannot be in contact. The machine is therefore designed to gently guide each individual pack into the machine without touching another.
+## Pleat wrapping machine
+
 
 
 ### The approximate cost of making our chocolate wrapping machine would be around 5000
