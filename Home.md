@@ -270,6 +270,17 @@ vii. Electrical power system
 viii. Automatic PLC control system complete with a touch screen.
 ## Over wrapping machine
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/overwrapping-machine-exporter.jpg)
+
+Chocolate over wrapping machine
+### Working of over wrapping machine
+An overwrapping machine is a wrapping machine which wraps a product or group of products with a sheet of film or paper and then using a series of folding and sealing operations forms a completely enclosed pack. The materials used by an overwrapper can vary greatly and include cellophane, polypropylene, polyethene and paper.
+
+Overwrapping machines provide a very high quality of presentation and produce a pack which has a “wrapped by hand” feeling to it. They are therefore often used where presentation quality needs to be high, for example for perfume and confectionery box wrapping. In addition, overwrapping uses little heat to provide a near hermetic seal and the film itself is cheaper than the polyolefin required for shrink wrapping. Therefore overwrapping offers cost savings for collation and distribution packs as well as individual packs. The only proviso is that the pack or collation to be wrapped needs to be rectilinear.
+### Over wrapping machine process
+The principle of overwrapping is that the product is pushed through a sheet of film which is cut from a single real. Either a base or longitudinal heat seal is the made where the film overlaps. As the pack moves through the machine shaped plates form the envelope appearance which is then sealed using heated plates or belts. Speeds can range from a few packs per minute for a semi-automatic machine up to 1000 per minute for the highest speed cigarette pack wrappers.
+## Foil and band wrapping machine
+
 
 
 ### The approximate cost of making our chocolate wrapping machine would be around 5000
