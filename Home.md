@@ -281,6 +281,66 @@ Overwrapping machines provide a very high quality of presentation and produce a 
 The principle of overwrapping is that the product is pushed through a sheet of film which is cut from a single real. Either a base or longitudinal heat seal is the made where the film overlaps. As the pack moves through the machine shaped plates form the envelope appearance which is then sealed using heated plates or belts. Speeds can range from a few packs per minute for a semi-automatic machine up to 1000 per minute for the highest speed cigarette pack wrappers.
 ## Foil and band wrapping machine
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Figure-5-Chocolte-foil-wrapping-machine.jpg)
+
+Foil and band wrapping machine
+### Working of foil and band wrapping machine
+It is a machine that you can use in wrapping ellipse chocolate or ball chocolate using different types of foils.
+A foil and band wrapping machine is a machine which first wraps a product in aluminium foil before the product is wrapped in a band of paper. This type of machine is used mainly for wrapping confectionery and chocolate bars. Turret styles of the machine are popular for achieving high running speeds in excess of 300 packs per minute.
+### Advantages of the Chocolate Foil Wrapping Machine
+The main advantages of the chocolate foil wrapping machine include:
+
+i. It adopts a frequency converter technique that converts the wrapping dimensions of the machine frequently.
+
+ii. It is user friendly with a complete PLC control system making it easy to operate.
+
+iii. The machine wraps the chocolate with high speed and gives it a wonderful appearance.
+
+iv. Very low operational costs since it is automatic and you do not need a lot of man power.
+### Disadvantages of the Chocolate Foil Wrapping Machine
+The disadvantages of the chocolate foil wrapping machine include:
+
+i. Any small malfunction of the machine can lead to the stoppage of the machine for a long period.
+
+ii. The initial cost of purchase and installation is also high.
+### Key features of the Chocolate Foil Wrapping machine
+The machine features a noxious material for the parts that are in direct contact with the chocolate.
+
+It also has a cam mechanism system that depends on a 3-phase synchronous motor to drive the operations.
+
+The wrapping disk of the machine has a number of pistons depending on the machine that can move intermittently.
+
+It also features rapid replacements of the supply wheel of the wrapping papers or foils.
+
+Apart from that, it also has an automatic shower lubrication system.
+
+The main lubricant is oil which you can find in a removable pallet.
+
+As a buyer, you will have to consider the following technical specifications featured in all chocolate foil wrapping machines.
+
+i. Wrapping capacity of the machine
+
+ii. Power supply system
+
+iii. Dimensions in terms of weight, packing size, packing paper size including thickness and width.
+### Main Parts of the Chocolate Foil Wrapping Machine
+The major parts of the chocolate wrapping machine are:
+
+i. PLC control system complete with a touch screen for easy display of the control parameters.
+
+ii. Shower lubricant distribution system
+
+iii. Removable oil pallets
+
+iv. Distribution system with conveyor belts, gears, and motors to drive the machine operations.
+
+v. Wrapping system with wrapping disks and pistons for better flexibility.
+
+vi. Feeder system that feeds the machine with the chocolate and the wrapping papers.
+
+vii. Automatic printing system
+
+viii. Automatic sensors and alarming system that improves the safety of the machine.
 
 
 ### The approximate cost of making our chocolate wrapping machine would be around 5000
