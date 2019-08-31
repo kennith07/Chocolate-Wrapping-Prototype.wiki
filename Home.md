@@ -363,6 +363,17 @@ Sleeve wrappers commonly use two reels of film which are joined to form a web. T
 Sleeve wrappers typically range from 600 to 1500mm in sealing jaw width, making them suitable for products less than 600mm up to 1500mm wide. Because the film is contained on a roll, the length of the product can be very long, limited only by the method of loading the product and the capacity of the heat shrink tunnel. Speeds of operation vary from manual systems producing 1 or 2 packs per minute up to medium speed systems running at 35 products per minute.
 ## Spiral wrapping machine
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/spiral%20wrapping%20machine.jpg)
+
+Spiral wrapping machine
+### Working of spiral wrapping machine
+A spiral wrapping machine is a wrapping machine which tightly wraps film around a product or group of products in a series of turns as the product is conveyed through the machine.
+
+Spiral wrapping machines are very similar in concept to pallet stretch wrappers except that the product moves through the machine as the device feeding the PVC stretch material “spirals” around it. Once the product has been wrapped, a “tube” of film has been formed around it and a hot blade cuts through the tube at the end of the product.
+
+This style of wrapping is suited to very long items, such as ladders, as well as for items which cannot be passed through a heat shrink tunnel.
+## Twist wrapping machine
+
 
 
 ### The approximate cost of making our chocolate wrapping machine would be around 5000
