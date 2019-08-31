@@ -374,6 +374,15 @@ Spiral wrapping machines are very similar in concept to pallet stretch wrappers 
 This style of wrapping is suited to very long items, such as ladders, as well as for items which cannot be passed through a heat shrink tunnel.
 ## Twist wrapping machine
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/twist%20wrapping%20machine.jpg)
+
+Chocolate twist wrapping machine
+### Working of twist wrapping machine
+A twist wrapping machine is a wrapping machine which seals the ends of the wrap simply by twisting the film. To enable this to take place the film needs to be stiff and cellophane is often used. Cellophane has the extra benefit of producing a nice crackling sound when the pack is unwrapped.
+
+Twist wrappers are almost exclusively found in the confectionery industry where they are used for the high-speed wrapping of individual sweets. Again, the sheet of film is fed from a reel and the pack is transferred through it. High throughput speeds of over 300 products per minute are possible.
+## Roll wrapping machine
+
 
 
 ### The approximate cost of making our chocolate wrapping machine would be around 5000
