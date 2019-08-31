@@ -399,7 +399,19 @@ Pleat wrapping machine
 A pleat wrapping machine gathers film around a product and then uses a label to seal the wrap. Pleat wrapping is mostly used for circular or non-rectangular products, such as soap or cheese. Usually, the pack is lifted through the film or paper which is then cut. An “iris” is then used to form the pattern of the pleats before a self-adhesive label is used to seal the pack.
 ## L Sealing wrapping machine
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Automatic-L-Bar-Sealer-Wrapping-Machine-Shrink-Packaging-Machine.jpg)
 
+L Sealing wrapping machine
+### Working of L Sealing wrapping machine
+An L sealing machine is a wrapping machine which uses heat sealable film folded in half along its length. The product to be wrapped is then placed between the two halves of the film before the film is sealed around the product using an L shaped sealing bar to produce a fully enclosed wrap.
+
+The “L seal” style of shrink wrap is used for display purposes. During wrapping, the excess film is trimmed away and removed. Polyolefin or PVC film is used with as much as a 40% shrink property when the heat is applied. After travelling through the heat shrink tunnel, the film is tightly shrunk around the product.
+
+One of the characteristics of L seal shrink wrapping is that the film must be perforated to allow the air to escape as the shrinking takes place. This means that the resultant wrap is not hermetic and does allow some transfer of aroma and bacteria. However, the perforations are so small that they are not easily seen by eye and with clever positioning, the holes can be placed so that they are in contact with the edges of the product being wrapped.
+### Speeds of L wrapping machine
+L sealing machines range from low cost, entry level chamber machines to high speed fully automatic shrink wrappers which owe more in principle to flowrappers than to shrink. These machines can run as fast as 120 packs per minute. Side sealing machines use the same principle as the L sealer but instead of a reciprocating L bar a continuous cutting wheel is employed to make the lateral seal whilst a reciprocating jaw separates the packs as the machine is running.
+
+Of equal importance as the wrapping machine is the shrink tunnel. At higher line speeds a high-quality heat tunnel is essential to ensure shrinking of the film at a high running speed.
 
 ### The approximate cost of making our chocolate wrapping machine would be around 5000
 
