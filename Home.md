@@ -67,11 +67,132 @@ The machine adopts full servo intelligent control and runs with low noise, which
 The machine is highly automated. It can be connected to the production line directly, the processes of feeding, forming, filling and sealing are fully automatic.
 The machine adopts the industrial touch screen, human-machine interface. It intuitively shows the parameter and has the menu operation, which makes the operator easier to use.
 
+### Advantages of the Chocolate Coin Wrapping Machine
+The main advantages of using the chocolate coin wrapping machine include:
+
+i. It has a servo intelligence control system that operates the machine with a lot of ease.
+
+ii. It produces very low noise thus making the working environment more comfortable for the operators.
+
+iii. It also fully automatic with a direct connection to the chocolate coin production line.
+
+The processes of forming, feeding, filling and sealing of the chocolate coins are all automatic.
+
+iv. The machine has an industrial touch screen that acts as an interface between you and the machine.
+
+The touch screen displays all the parameters and the menu making it easy for you to operate the machine.
+
+v. The machine has sensors that will automatically stop the machine in case of any issues thus enhancing safety.
+
+### Disadvantages of the Chocolate Coin Wrapping Machine
+Some of the disadvantages of using the chocolate wrapping machine include:
+
+i. The initial cost of purchasing and setting up the machine in the production line is high.
+
+ii. It covers a wide floor range thus requiring a bigger room to set up the operations.
+
+### Key features of the Chocolate Coin Wrapping Machine
+Whenever you are purchasing a chocolate coin wrapping machine, you have to consider the following features.
+
+i. Production capacity and the wrapping arrangements.
+
+ii. Total power requirements
+
+iii. Machine dimensions including the weight and size.
+
+iv. Touch screen and PLC control system
+
+v. Sensors that can automatically detect the presence of chocolate and paper.
+
+vi. Flexible die mould system which you can change to different sizes.
+
+vii. Proper certification such as CE and ISO that ensures the machine is of high quality.
+### Main Parts of the Chocolate Coin Wrapping machine
+The main parts of the chocolate coin wrapping machine include:
+
+i. Chocolate foil cutting unit
+
+ii. Chocolate coin wrapping unit that simultaneously wraps the chocolate coins from the top and the bottom.
+
+iii. Distribution system consisting of a conveyor belt and the feeders.
+
+iv. Coining units that double the printing time and guarantee perfect coining.
+
+v. Power unit that will provide the power the machine needs for normal operations.
+
+vi. Intelligent temperature controller
+
+vii. PLC control system complete with a touch screen for easy operations.
+
 ## Chocolate bar wrapping machine
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/maxresdefault.jpg)
 
 chocolate bar wrapping machine
+
+It is a machine that you can use in packaging chocolate bars in paper aluminum or cardboard wrappers.
+
+The machine also hermetically seals the wrappers for the ultimate convenience in storage and use.
+
+Some of the chocolate bar wrapping machines include:
+
+Chocolate bar fold wrapping machine
+
+Chocolate bar horizontal flow wrapping machine
+
+Chocolate bar cartoning machine
+
+### Advantages of a Chocolate Bar Wrapping Machine
+Some of the major advantages of using the chocolate wrapping machines include:
+
+i. It guarantees the highest quality of wrapping with the best designs.
+
+ii. It also offers different wrapping solutions in the form of bands, envelopes, and cubes among others.
+
+iii. The machine has special features that increase the ease with which you can operate the machine.
+
+iv. It is fully automatic thus speeding the process of wrapping the chocolate bars.
+
+v. It has an extremely gentle chocolate bar handling procedure thus avoiding breakages and saving on cost.
+
+### Disadvantages of a Chocolate Bar Wrapping Machine
+The main demerits of using the chocolate bar wrapping machine include:
+
+i. As easy as it is to operate, you might need to train on the key wrapping specifications which is an additional cost.
+
+ii. Just like any other machine, the initial cost of purchasing and fixing the machine is often high.
+
+### Key features of a Chocolate Bar Wrapping Machine
+The machine features DC driving motors with inverters under the control of a PLC system.
+
+You can also set the length of the bar and the wrapping speed on a touch screen display system.
+
+The machine features other flexible parameters allowing you to customize accordingly such as:
+
+i. Bag width adjustments according to the specifications of the products.
+
+ii. Dimensions in terms of size, and weight of the machine.
+
+The machine materials such as stainless steel ensure easy flow and no contamination of the chocolate.
+
+Apart from that, you will also find a double transducer control system with a flexible bag length cutting system.
+
+The machine has self-diagnostic abilities in case of a malfunction with a clear display of the malfunction.
+
+A highly sensitive registered photo mark tracking and a digital input cutting position.
+
+### Main Parts of a Chocolate Bar Wrapping Machine
+The main parts of the machine include:
+
+i. A distribution system complete with conveyors, motors, and gears for easy transportation.
+
+ii. Self-diagnostic system to detect any issues with the machine.
+
+iii. PID temperature control system that regulates the temperature of the machine.
+
+iv. Sensors that can detect the presence of raw materials and wrapping papers.
+
+v. A wrapping system that will accurately wrap and cut the wrapping material around the chocolate bars.
 
 ### The approximate cost of making our chocolate wrapping machine would be around 5000
 
