@@ -110,7 +110,17 @@ Design a chocolate wrapping machine which is full Automatic, Which does wrapping
 7) machine weight should be less than 10 kg.
 
 ## Problem definition version 1.1.2
-Design 
+Design a chocolate wrapping machine which is full Automatic, Which does wrapping of bar chocolate, Which is Portable, With a switch system, and Without sensor of count of chocolates, Whose size should be within 1*1*2 ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, Should be manufactured with stainless steel as major material, 30 chocolates should be wrapped within a minute,  Should wrap a chocolate of size 8 cm, and weigh less than 10 kg so that it is portable.
+
+## List of function
+1) There should be sound indication on exhaustion of wrapping material of chocolate.
+
+2) There should be LED bulb glowing when the machine is on.
+
+3) The speed of conveyor belt of machine should be controlled with the help of switch/es.
+
+## Problem definition version 1.1.3
+Design a chocolate wrapping machine which is full Automatic, Which does wrapping of bar chocolate, Which is Portable, With a switch system, and Without sensor of count of chocolates, Whose size should be within 1*1*2 ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, Should be manufactured with stainless steel as major material, 30 chocolates should be wrapped within a minute,  Should wrap a chocolate of size 8 cm, and weigh less than 10 kg so that it is portable, There should be sound indication on exhaustion of wrapping material in the machine, There should be LED bulb glowing when the machine is on and The speed of conveyor belt of machine should be controlled with the help of switch/es.
 
 
 
