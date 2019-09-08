@@ -43,7 +43,7 @@ Yes there should be a sound indication.
 
 It should be switch system.
 
-12) What is the chocolate?
+12) What is the size of chocolate?
 
 Size of chocolate is 8 cm (This question is because there should be periodic wrapping and cutting of wrapper.).
 
