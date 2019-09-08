@@ -1,0 +1,125 @@
+# Problem definition of chocolate wrapping machine
+1) What should be the size of chocolate wrapping machine?
+
+1ft*1ft*2ft.
+
+2) At what cost should the machine be manufactured?
+
+It should be manufactured at the cost of Rs 5000.
+
+3) What type of chocolate wrapping machine to be made?
+
+To wrap chocolate bars?
+
+4) Should the machine be automatic or manual?
+
+It should be Automatic.
+
+5) What should be the thickness of wrapping material?
+
+Thickness should be within 7-8 micron.
+
+6) From what material should the machine be manufactured?
+
+It should be made up of stainless steel.
+
+7) What should be the maximum speed of wrapping of chocolate?
+
+It should be 30 chocolates/minute.
+
+8) Should there be any sensor to count number of chocolates wrapped?
+
+No. 
+
+9) Should the machine be portable or fixed?
+
+It should be portable.
+
+10) Should there be any indication if wrapping material is exhausted?
+
+Yes there should be a sound indication.  
+
+11) Should it be button system or switch system?
+
+It should be switch system.
+
+12) What is the chocolate?
+
+Size of chocolate is 8 cm (This question is because there should be periodic wrapping and cutting of wrapper.).
+
+13) Should there be any indication when machine is on?
+
+Yes there should be a LED glowing.
+
+14) What should be the weight of machine?
+
+It should be less than 10 kg so that it is portable.
+
+15) Should the speed of conveyor belt be a variable speed which can be controlled?
+
+Yes it should be controlled by a switch system.
+
+## Objectives
+1) Bar chocolate should be wrapped by the machine.
+
+2) It should be automatic.
+
+3) Without sensor to count chocolate.
+
+4) It should be portable.
+
+5) It should be of switch system.
+
+## Pair wise comparison chart
+
+|Objectives|Bar wrapping|Automatic|Without sensor|Portable|Switch system|Total|
+|----------|------------|---------|--------------|--------|-------------|-----|
+|**Bar wrapping**|-|0|1|1|1|3|
+|**Automatic**|1|-|1|1|1|4|
+|**Without sensor**|0|0|-|0|0|0|
+|**Portable**|1|0|1|-|0|2|
+|**Switch system**|0|0|1|0|-|1|
+
+## Priorities of objective
+1) Automatic
+
+2) Bar wrapping 
+
+3) Portable
+
+4) Switch system
+
+5) Without sensor
+
+## Problem definition version 1.1.1 
+Design a chocolate wrapping machine which is full Automatic, Which does wrapping of bar chocolate, Which is Portable, With a switch system, and Without sensor of count of chocolates.
+
+## List of constraints
+1) Size should be 1*1*2 ft.
+
+2) Manufacturing cost within Rs 5000.
+
+3) Thickness of wrapping material is 7-8 micron.
+
+4) Made of stainless steel.
+
+5) Speed of wrapping should be 30 chocolates/minute.
+
+6) Size of chocolate is 8 cm.
+
+7) machine weight should be less than 10 kg.
+
+## Problem definition version 1.1.2
+Design 
+
+
+
+
+
+
+
+
+
+
+
+ 
