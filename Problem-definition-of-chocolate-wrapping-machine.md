@@ -9,7 +9,7 @@ It should be manufactured at the cost of Rs 5000.
 
 3) What type of chocolate wrapping machine to be made?
 
-To wrap chocolate bars?
+To wrap chocolate bars.
 
 4) Should the machine be automatic or manual?
 
