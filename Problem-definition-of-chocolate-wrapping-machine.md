@@ -95,7 +95,7 @@ Yes it should be controlled by a switch system.
 Design a chocolate wrapping machine which is full Automatic, Which does wrapping of bar chocolate, Which is Portable, With a switch system, and Without sensor of count of chocolates.
 
 ## List of constraints
-1) Size should be 1*1*2 ft.
+1) Size should be 1ft 1ft 2ft.
 
 2) Manufacturing cost within Rs 5000.
 
