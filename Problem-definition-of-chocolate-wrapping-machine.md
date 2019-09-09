@@ -63,6 +63,10 @@ Yes it should be controlled by a switch system.
 
 Yes it should attach.
 
+17) Should it print any manufacturing information?
+
+Yes it should print manufactured date, expiry date, batch no., MRP.
+
 ## List of objectives, constraints, and functions
 
 |S.I.NO.|objective|constraint|function|
