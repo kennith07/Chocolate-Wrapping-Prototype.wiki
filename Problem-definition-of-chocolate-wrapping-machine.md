@@ -59,6 +59,10 @@ It should be less than 10 kg so that it is portable.
 
 Yes it should be controlled by a switch system.
 
+16) Should it attach label when wrapping is done?
+
+Yes it should attach.
+
 ## List of objectives, constraints, and functions
 
 |S.I.NO.|objective|constraint|function|
@@ -66,8 +70,8 @@ Yes it should be controlled by a switch system.
 |01.|Automatic|Size should be 1ft 1ft 2ft|Sound indication on exhaustion on wrapping material|
 |02.|Bar chocolate wrapping|Should be manufactured within 5000|Led bulb should be on when machine is on|
 |03.|Portable|Thickness of wrapping material should within 7-8 micron|Speed of conveyor belt should controlled by switch system|
-|04.|Switch system|Machine should be manufactured with stainless steel||
-|05.|Without sensor|Speed of wrapping should be 30 chocolates per minute||
+|04.|Switch system|Machine should be manufactured with stainless steel|It should attach label when wrapping is done|
+|05.|Without sensor|Speed of wrapping should be 30 chocolates per minute|It should print manufactured date MRP batch no. and expiry date|
 |06.||Size of chocolate to be wrapped is 8 cm||
 |07.||Machine should be less than 10 kg|| 
 
@@ -131,8 +135,12 @@ Design a chocolate wrapping machine which is full Automatic, Which does wrapping
 
 3) The speed of conveyor belt of machine should be controlled with the help of switch/es.
 
+4) It should attach label when wrapping is done.
+
+5) It should print MRP batch no. expiry date manufactured date.
+
 ## Problem definition version 1.1.3
-Design a chocolate wrapping machine which is full Automatic, Which does wrapping of bar chocolate, Which is Portable, With a switch system, and Without sensor of count of chocolates, Whose size should be within 1ft 1ft 2ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, Should be manufactured with stainless steel as major material, 30 chocolates should be wrapped within a minute,  Should wrap a chocolate of size 8 cm, and weigh less than 10 kg so that it is portable, There should be sound indication on exhaustion of wrapping material in the machine, There should be LED bulb glowing when the machine is on and The speed of conveyor belt of machine should be controlled with the help of switch/es.
+Design a chocolate wrapping machine which is full Automatic, Which does wrapping of bar chocolate, Which is Portable, With a switch system, and Without sensor of count of chocolates, Whose size should be within 1ft 1ft 2ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, Should be manufactured with stainless steel as major material, 30 chocolates should be wrapped within a minute,  Should wrap a chocolate of size 8 cm, and weigh less than 10 kg so that it is portable, There should be sound indication on exhaustion of wrapping material in the machine, There should be LED bulb glowing when the machine is on and The speed of conveyor belt of machine should be controlled with the help of switch/es, It should attach label when wrapping is done, It should print manufactured date batch no. MRP and expiry date.
 
 
 
