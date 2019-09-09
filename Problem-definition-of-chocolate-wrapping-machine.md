@@ -68,7 +68,7 @@ Yes it should be controlled by a switch system.
 |03.|Portable|Thickness of wrapping material should within 7-8 micron|Speed of conveyor belt should controlled by switch system|
 |04.|Switch system|Machine should be manufactured with stainless steel||
 |05.|Without sensor|Speed of wrapping should be 30 chocolates per minute||
-|06.||Size of chocolate is 8 cm||
+|06.||Size of chocolate to be wrapped is 8 cm||
 |07.||Machine should be less than 10 kg|| 
 
 ## Objectives
