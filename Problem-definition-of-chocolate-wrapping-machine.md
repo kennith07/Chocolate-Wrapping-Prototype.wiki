@@ -59,6 +59,18 @@ It should be less than 10 kg so that it is portable.
 
 Yes it should be controlled by a switch system.
 
+## List of objectives, constraints, and functions
+
+|S.I.NO.|objective|constraint|function|
+|-------|---------|----------|--------|
+|01.|Automatic|Size should be 1ft 1ft 2ft|Sound indication on exhaustion on wrapping material|
+|02.|Bar chocolate wrapping|Should be manufactured within 5000|Led bulb should be on when machine is on|
+|03.|Portable|Thickness of wrapping material should within 7-8 micron|Speed of conveyor belt should controlled by switch system|
+|04.|Switch system|Machine should be manufactured with stainless steel||
+|05.|Without sensor|Speed of wrapping should be 30 chocolates per minute||
+|06.||Size of chocolate is 8 cm||
+|07.||Machine should be less than 10 kg|| 
+
 ## Objectives
 1) Bar chocolate should be wrapped by the machine.
 
