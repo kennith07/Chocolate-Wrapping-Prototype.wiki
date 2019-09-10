@@ -83,6 +83,17 @@ The Heat sealers should be fixed and seal the wrapper.
 
 I want heat sealers cum wrapper cutter.
 
+22) Do you want any display?
+
+Yes there should be display to show number of chocolates wrapped and it should also show date and time.
+
+23) Do you want the printer to take information from display or set manually?
+
+It should print date and time displayed on the display.
+
+24) How do you want the display to take information from the user?
+
+It should take information from button fixed so that information is set manually.
 
 
 ## List of objectives, constraints, and functions
@@ -97,6 +108,9 @@ I want heat sealers cum wrapper cutter.
 |06.|Fixed heat sealers|Size of chocolate to be wrapped is 8 cm|There should be a Bar code printer|
 |07.||Machine should be less than 10 kg|There should be a colour printer fixed in machine to print the brand name of the chocolate|
 |08.|||The machine should have heat sealers cum cutters to seal, cut and seperate two chocolates| 
+|09.|||There should be display to show number of chocolates wrapped, date and time|
+|10.|||The printer should print the same date and time displayed on the display automatically(date and time are entered manually)|
+|11.|||The display should take information from the buttons that are fixed for display|
 
 ## Objectives
 1) Bar chocolate should be wrapped by the machine.
