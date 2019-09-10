@@ -27,7 +27,7 @@ It should be made up of stainless steel.
 
 It should be 5 chocolates/minute.
 
-8) Should there be any sensor to count number of chocolates wrapped?
+8) Should there be any sensors used in machine?
 
 Yes.
 
@@ -68,7 +68,20 @@ Yes it should attach.
 Yes it should print manufactured date, expiry date, batch no., MRP.
 
 18) Should there be any bar code reader to be printed on wrapper?
+
 Yes.
+
+19) Should there be any colour printer to print the brand name of the chocolate?
+
+Yes there should be a colour printer fixed on the machine to print brand name.
+
+20) Do you want fixed Heat sealers or Movable heat sealers?
+
+The Heat sealers should be fixed and seal the wrapper.
+
+21) Do you want heat sealers cum wrapper cutter or only heat sealers?
+
+I want heat sealers cum wrapper cutter.
 
 
 
@@ -79,10 +92,11 @@ Yes.
 |01.|Automatic|Size should be 1ftx1ftx2ft|Sound indication on exhaustion on wrapping material|
 |02.|Bar chocolate wrapping|Should be manufactured within 5000|Led bulb should be on when machine is on|
 |03.|Portable|Thickness of wrapping material should within 7-8 micron|Speed of conveyor belt should controlled by switch system|
-|04.|Switch system|Machine should be manufactured with stainless steel|It should attach label when wrapping is done|
-|05.|Without sensor (to count the number of chocolates wrapped)|Speed of wrapping should be 5 chocolates per minute|It should print manufactured date MRP batch no. and expiry date|
-|06.||Size of chocolate to be wrapped is 8 cm|There should be a Bar code printer|
-|07.||Machine should be less than 10 kg|| 
+|04.|with sensors|Machine should be manufactured with stainless steel|It should attach label when wrapping is done|
+|05.|Switch system|Speed of wrapping should be 5 chocolates per minute|It should print manufactured date MRP batch no. and expiry date|
+|06.|Fixed heat sealers|Size of chocolate to be wrapped is 8 cm|There should be a Bar code printer|
+|07.||Machine should be less than 10 kg|There should be a colour printer fixed in machine to print the brand name of the chocolate|
+|08.|||The machine should have heat sealers cum cutters to seal, cut and seperate two chocolates| 
 
 ## Objectives
 1) Bar chocolate should be wrapped by the machine.
@@ -95,15 +109,18 @@ Yes.
 
 5) It should be of switch system.
 
+6) It should have fixed heat sealers.
+
 ## Pair wise comparison chart
 
-|Objectives|Bar wrapping|Automatic|Without sensor(count of number of chocolates wrapped)|Portable|Switch system|Total|
-|----------|------------|---------|--------------|--------|-------------|-----|
-|**Bar wrapping**|-|0|1|1|1|3|
-|**Semi automatic**|1|-|1|1|1|4|
-|**With sensor of count** |0|0|-|0|1|1|
-|**Portable**|1|0|1|-|0|2|
-|**Switch system**|0|0|0|0|-|0|
+|Objectives|Bar wrapping|Automatic|With sensors|Portable|Switch system|Fixed heat sealers|Total|
+|----------|------------|---------|--------------|--------|-------------|---------|-----|
+|**Bar wrapping**|-|0|1|1|1|1|4|
+|**Semi automatic**|1|-|1|1|1|1|5|
+|**With sensors** |0|0|-|0|1|1|2|
+|**Portable**|1|0|1|-|0|1|3|
+|**Switch system**|0|0|0|0|-|1|1|
+|**Fixed heat sealers**|0|0|0|0|0|-|0|
 
 ## Priorities of objective
 1) Semi-Automatic
@@ -116,8 +133,10 @@ Yes.
 
 5) Switch system
 
+6) Fixed heat sealers
+
 ## Problem definition version 1.1.1 
-Design a chocolate wrapping machine which is semi-Automatic, Which does wrapping of bar chocolate, Which is Portable, With sensor of count of chocolates and With a switch system.
+Design a chocolate wrapping machine which is semi-Automatic, Which does wrapping of bar chocolate, Which is Portable, With sensors, With a switch system and Which has Fixed heat sealers in it.
 
 ## List of constraints
 1) Size should be 1ftx1ftx2ft.
@@ -130,12 +149,12 @@ Design a chocolate wrapping machine which is semi-Automatic, Which does wrapping
 
 5) Speed of wrapping should be 10 chocolates/minute.
 
-6) Size of chocolate is 8 cm.
+6) Size of chocolate is 8 cm x 1 cm x 0.3 cm
 
 7) machine weight should be less than 10 kg.
 
 ## Problem definition version 1.1.2
-Design a chocolate wrapping machine which is Semi-Automatic, Which does wrapping of bar chocolate, Which is Portable, With a switch system, and With sensor of count of chocolates, Whose size should be within 1ftx1ftx2ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, Should be manufactured with stainless steel as major material, 10 chocolates should be wrapped within a minute,  Should wrap a chocolate of size 8 cm, and weigh less than 10 kg so that it is portable.
+Design a chocolate wrapping machine which is Semi-Automatic, Which does wrapping of bar chocolate, Which is Portable, With sensors, Which has switch system in it, Which has Fixed heat sealers, Whose size should be within 1ftx1ftx2ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, Should be manufactured with stainless steel as major material, 10 chocolates should be wrapped within a minute, Size of chocolate to be wrapped is 8 cm x 1 cm x 0.3 cm, and weigh less than 10 kg so that it is portable.
 
 ## List of function
 1) There should be sound indication on exhaustion of wrapping material of chocolate.
@@ -150,8 +169,12 @@ Design a chocolate wrapping machine which is Semi-Automatic, Which does wrapping
 
 6) There should be a Bar code printer to be printed on wrapper.
 
+7) The machine should have heat sealers cum cutters to seal, cut and seperate two chocolates.
+
+8) There should be a colour printer fixed in machine to print the brand name of the chocolate.
+
 ## Problem definition version 1.1.3
-Design a chocolate wrapping machine which is Semi-Automatic, Which does wrapping of bar chocolate, Which is Portable, With a switch system, and With sensor of count of chocolates, Whose size should be within 1ftx1ftx2ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, Should be manufactured with stainless steel as major material, 10 chocolates should be wrapped within a minute,  Should wrap a chocolate of size 8 cm, and weigh less than 10 kg so that it is portable, There should be sound indication on exhaustion of wrapping material in the machine, There should be LED bulb glowing when the machine is on and The speed of conveyor belt of machine should be controlled with the help of switch/es, It should attach label when wrapping is done, It should print manufactured date batch no. MRP and expiry date,  There should be a Bar code printer to be printed on wrapper.
+Design a chocolate wrapping machine which is Semi-Automatic, Which does wrapping of bar chocolate, Which is Portable,  With sensors, Which has switch system in it, Which has Fixed heat sealers, Whose size should be within 1ftx1ftx2ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, The machine Should be manufactured with stainless steel as major material, 10 chocolates should be wrapped within a minute, Size of chocolate to be wrapped is 8 cm x 1 cm x 0.3 cm, and weigh less than 10 kg so that it is portable, There should be sound indication on exhaustion of wrapping material in the machine, There should be LED bulb glowing when the machine is on and The speed of conveyor belt of machine should be controlled with the help of switch/es, It should attach label when wrapping is done, It should print manufactured date batch no. MRP and expiry date,  There should be a Bar code printer to be printed on wrapper, The machine should have heat sealers cum cutters to seal, cut and seperate two chocolates, There should be a colour printer fixed in machine to print the brand name of the chocolate.
 
 
 
