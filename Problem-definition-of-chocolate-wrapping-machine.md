@@ -147,14 +147,14 @@ Design a chocolate wrapping machine which is semi-Automatic, Which does wrapping
 
 4) Machine should be made of stainless steel.
 
-5) Speed of wrapping should be 10 chocolates/minute.
+5) Speed of wrapping should be 5 chocolates/minute.
 
 6) Size of chocolate is 8 cm x 1 cm x 0.3 cm
 
 7) machine weight should be less than 10 kg.
 
 ## Problem definition version 1.1.2
-Design a chocolate wrapping machine which is Semi-Automatic, Which does wrapping of bar chocolate, Which is Portable, With sensors, Which has switch system in it, Which has Fixed heat sealers, Whose size should be within 1ftx1ftx2ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, Should be manufactured with stainless steel as major material, 10 chocolates should be wrapped within a minute, Size of chocolate to be wrapped is 8 cm x 1 cm x 0.3 cm, and weigh less than 10 kg so that it is portable.
+Design a chocolate wrapping machine which is Semi-Automatic, Which does wrapping of bar chocolate, Which is Portable, With sensors, Which has switch system in it, Which has Fixed heat sealers, Whose size should be within 1ftx1ftx2ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, Should be manufactured with stainless steel as major material, 5 chocolates should be wrapped within a minute, Size of chocolate to be wrapped is 8 cm x 1 cm x 0.3 cm, and weigh less than 10 kg so that it is portable.
 
 ## List of function
 1) There should be sound indication on exhaustion of wrapping material of chocolate.
@@ -174,7 +174,7 @@ Design a chocolate wrapping machine which is Semi-Automatic, Which does wrapping
 8) There should be a colour printer fixed in machine to print the brand name of the chocolate.
 
 ## Problem definition version 1.1.3
-Design a chocolate wrapping machine which is Semi-Automatic, Which does wrapping of bar chocolate, Which is Portable,  With sensors, Which has switch system in it, Which has Fixed heat sealers, Whose size should be within 1ftx1ftx2ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, The machine Should be manufactured with stainless steel as major material, 10 chocolates should be wrapped within a minute, Size of chocolate to be wrapped is 8 cm x 1 cm x 0.3 cm, and weigh less than 10 kg so that it is portable, There should be sound indication on exhaustion of wrapping material in the machine, There should be LED bulb glowing when the machine is on and The speed of conveyor belt of machine should be controlled with the help of switch/es, It should attach label when wrapping is done, It should print manufactured date batch no. MRP and expiry date,  There should be a Bar code printer to be printed on wrapper, The machine should have heat sealers cum cutters to seal, cut and seperate two chocolates, There should be a colour printer fixed in machine to print the brand name of the chocolate.
+Design a chocolate wrapping machine which is Semi-Automatic, Which does wrapping of bar chocolate, Which is Portable,  With sensors, Which has switch system in it, Which has Fixed heat sealers, Whose size should be within 1ftx1ftx2ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, The machine Should be manufactured with stainless steel as major material, 5 chocolates should be wrapped within a minute, Size of chocolate to be wrapped is 8 cm x 1 cm x 0.3 cm, and weigh less than 10 kg so that it is portable, There should be sound indication on exhaustion of wrapping material in the machine, There should be LED bulb glowing when the machine is on and The speed of conveyor belt of machine should be controlled with the help of switch/es, It should attach label when wrapping is done, It should print manufactured date batch no. MRP and expiry date,  There should be a Bar code printer to be printed on wrapper, The machine should have heat sealers cum cutters to seal, cut and seperate two chocolates, There should be a colour printer fixed in machine to print the brand name of the chocolate.
 
 
 
