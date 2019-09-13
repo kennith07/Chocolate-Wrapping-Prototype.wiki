@@ -116,11 +116,11 @@ Yes there should be a alarm sound with red coloured LED glowing.
 
 |Objectives|Bar wrapping|Semi-Automatic|With sensors|Portable|Switch system|Total|
 |----------|------------|---------|--------------|--------|-------------|---------|-----|
-|**Bar wrapping**|-|0|1|1|1|1|4|
-|**Semi-automatic**|1|-|1|1|1|1|5|
-|**With sensors** |0|0|-|0|1|1|2|
-|**Portable**|1|0|1|-|0|1|3|
-|**Switch system**|0|0|0|0|-|1|1|
+|**Bar wrapping**|-|0|1|1|1|3|
+|**Semi-automatic**|1|-|1|1|1|4|
+|**With sensors** |0|0|-|0|1|1|
+|**Portable**|1|0|1|-|0|2|
+|**Switch system**|0|0|0|0|-|0|
 
 ## Priorities of objective
 1) Semi-Automatic
