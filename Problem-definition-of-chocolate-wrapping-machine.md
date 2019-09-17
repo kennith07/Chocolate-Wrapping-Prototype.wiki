@@ -90,7 +90,7 @@ Yes there should be a alarm sound with red coloured LED glowing.
 |-------|---------|----------|--------|
 |01.|Semi-Automatic|Size should be 1ftx1ftx2ft|Sound indication on exhaustion on wrapping material|
 |02.|Bar chocolate wrapping|Should be manufactured within 5000|Led bulb should be on when machine is on|
-|03.|Portable|Thickness of wrapping material should be within 7-8 micron|It should attach label when wrapping is done|
+|03.|Portable|Thickness of wrapping material should be within 7-8 micron|The chocolates should move with the help of conveyor belt|
 |04.|with sensors|Machine should be manufactured with stainless steel| There should be display to show number of chocolates wrapped, date and time |
 |05.|Switch system|Speed of wrapping should be 5 chocolates per minute| The display should take information from the buttons that are fixed for display |
 |06.||Size of chocolate to be wrapped is 8 cm x 1 cm x 03 cm||
@@ -156,28 +156,28 @@ Design a chocolate wrapping machine which is semi-Automatic, Which does wrapping
 Design a chocolate wrapping machine which is Semi-Automatic, Which does wrapping of bar chocolate, Which is Portable, With sensors and Which has switch system in it, Whose size should be within 1ftx1ftx2ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, Should be manufactured with stainless steel as major material, 5 chocolates should be wrapped within a minute, Size of chocolate to be wrapped is 8 cm x 1 cm x 0.3 cm, and weigh less than 10 kg so that it is portable.
 
 ## List of function
-1) There should be sound indication on exhaustion of wrapping material of chocolate.
+1) There should be sound indication on exhaustion of wrapping material of chocolate.(beep)
 
-2) There should be LED bulb glowing when the machine is on.
+2) There should be LED bulb glowing when the machine is on.(indication)
 
-3) It should attach label when wrapping is done.
+3) The chocolates should move with the help of conveyor belt.(transport)
 
-4) The machine should have heat sealers cum cutters to seal, cut and seperate two chocolates.
+4) The machine should have heat sealers cum cutters to seal, cut and seperate two chocolates.(sealing)
 
-5) There should be sensor to count number of chocolates wrapped.
+5) There should be sensor to count number of chocolates wrapped.(sensing)
 
-6) The display should take information from the buttons that are fixed for display.
+6) The display should take information from the buttons that are fixed for display.(display)
 
-7) There should be display to show number of chocolates wrapped, date and time.
+7) There should be display to show number of chocolates wrapped, date and time.(display)
 
-8) There should be sensor to detect the presence of chocolate and then wrap.
+8) There should be sensor to detect the presence of chocolate and then wrap.(sensing)
 
-9) There should be alarm sound and LED glowing when the machine is overheated and crossed safety condition.
+9) There should be alarm sound and LED glowing when the machine is overheated and crossed safety condition.(emergency alert)
 
-10) There should be movable heat sealers to seal the wrapper.
+10) There should be movable heat sealers to seal the wrapper.(sealing)
 
 ## Problem definition version 1.1.3
-Design a chocolate wrapping machine which is Semi-Automatic, Which does wrapping of bar chocolate, Which is Portable,  With sensors, Which has switch system in it, Which has Fixed heat sealers, Whose size should be within 1ftx1ftx2ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, The machine Should be manufactured with stainless steel as major material, 5 chocolates should be wrapped within a minute, Size of chocolate to be wrapped is 8 cm x 1 cm x 0.3 cm, and weigh less than 10 kg so that it is portable, There should be sound indication on exhaustion of wrapping material in the machine, There should be LED bulb glowing when the machine is on, It should attach label when wrapping is done,  The machine should have heat sealers cum cutters to seal, cut and seperate two chocolates,  There should be display to show number of chocolates wrapped, date and time, The display should take information from the buttons that are fixed for display, There should be sensor to detect the presence of chocolate and then wrap, There should be sensor to count number of chocolates wrapped, There should be alarm sound and LED glowing when the machine is overheated and crossed safety condition.
+Design a chocolate wrapping machine which is Semi-Automatic, Which does wrapping of bar chocolate, Which is Portable,  With sensors, Which has switch system in it, Which has Fixed heat sealers, Whose size should be within 1ftx1ftx2ft, which should manufactured within Rs 5000, Whose wrapping material thickness should be within 7-8 micron, The machine Should be manufactured with stainless steel as major material, 5 chocolates should be wrapped within a minute, Size of chocolate to be wrapped is 8 cm x 1 cm x 0.3 cm, and weigh less than 10 kg so that it is portable, There should be sound indication on exhaustion of wrapping material in the machine, There should be LED bulb glowing when the machine is on, The chocolates should move with the help of conveyor belt,  The machine should have heat sealers cum cutters to seal, cut and seperate two chocolates,  There should be display to show number of chocolates wrapped, date and time, The display should take information from the buttons that are fixed for display, There should be sensor to detect the presence of chocolate and then wrap, There should be sensor to count number of chocolates wrapped, There should be alarm sound and LED glowing when the machine is overheated and crossed safety condition.
 
 
 
