@@ -1,88 +1,88 @@
 # Problem definition of chocolate wrapping machine
-1) What should be the size of chocolate wrapping machine?
+|1) What should be the size of chocolate wrapping machine?|
+|---------------------------------------------------------|
+|1ftx1ftx2ft.|
 
-1ftx1ftx2ft.
+|2) At what cost should the machine be manufactured?|
+|---------------------------------------------------|
+|It should be manufactured at the cost of Rs 5000.|
 
-2) At what cost should the machine be manufactured?
+|3) What type of chocolate should the machine wrap?|
+|--------------------------------------------------|
+|It should wrap chocolate bars.|
 
-It should be manufactured at the cost of Rs 5000.
+|4) Should the machine be automatic or manual?|
+|---------------------------------------------|
+|It should be semi-Automatic.|
 
-3) What type of chocolate should the machine wrap?
+|5) What should be the thickness of wrapping material?|
+|-----------------------------------------------------|
+|Thickness should be within 7-8 micron.|
 
-It should wrap chocolate bars.
+|6) From what material should the machine be manufactured?|
+|---------------------------------------------------------|
+|It should be made up of stainless steel.|
 
-4) Should the machine be automatic or manual?
+|7) What should be the maximum speed of wrapping of chocolate?|
+|-------------------------------------------------------------|
+|It should be 5 chocolates/minute.|
 
-It should be semi-Automatic.
+|8) Should there be any sensors used in machine?|
+|-----------------------------------------------|
+|Yes.|
 
-5) What should be the thickness of wrapping material?
+|9) Should the machine be portable or fixed?|
+|-------------------------------------------|
+|It should be portable.|
 
-Thickness should be within 7-8 micron.
+|10) Should there be any indication if wrapping material is exhausted?|
+|---------------------------------------------------------------------|
+|Yes there should be a sound indication with the help of sensor.  |
 
-6) From what material should the machine be manufactured?
+|11) Should it be button system or switch system?|
+|------------------------------------------------|
+|It should be switch system.|
 
-It should be made up of stainless steel.
+|12) What is the size of chocolate?|
+|----------------------------------|
+|Size of chocolate is 8 cm x 1 cm x 0.3 cm example cadbury dairy milk (This question is because there should be periodic wrapping and cutting of wrapper.).|
 
-7) What should be the maximum speed of wrapping of chocolate?
+|13) Should there be any indication when machine is on?|
+|------------------------------------------------------|
+|Yes there should be a LED glowing.|
 
-It should be 5 chocolates/minute.
-
-8) Should there be any sensors used in machine?
-
-Yes.
-
-9) Should the machine be portable or fixed?
-
-It should be portable.
-
-10) Should there be any indication if wrapping material is exhausted?
-
-Yes there should be a sound indication with the help of sensor.  
-
-11) Should it be button system or switch system?
-
-It should be switch system.
-
-12) What is the size of chocolate?
-
-Size of chocolate is 8 cm x 1 cm x 0.3 cm example cadbury dairy milk (This question is because there should be periodic wrapping and cutting of wrapper.).
-
-13) Should there be any indication when machine is on?
-
-Yes there should be a LED glowing.
-
-14) What should be the weight of machine?
-
-It should be less than 10 kg so that it is portable.
+|14) What should be the weight of machine?|
+|-----------------------------------------|
+|It should be less than 10 kg so that it is portable.|
 
 
-15) Should it attach label when wrapping is done?
+|15) How should the chocolate move?|
+|----------------------------------|
+|The chocolates should move with the help of conveyor belt.|
 
-Yes it should attach.
+|16) Do you want fixed Heat sealers or Movable heat sealers?|
+|-----------------------------------------------------------|
+|The Heat sealers should be movable and seal the wrapper.|
 
-16) Do you want fixed Heat sealers or Movable heat sealers?
+|17)  Do you want heat sealers cum wrapper cutter or only heat sealers?|
+|----------------------------------------------------------------------|
+|I want heat sealers cum wrapper cutter.|
 
-The Heat sealers should be movable and seal the wrapper.
+|18) Do you want any display?|
+|-------------|
+|Yes there should be display to show number of chocolates wrapped and it should also show date and time.|
 
-17)  Do you want heat sealers cum wrapper cutter or only heat sealers?
+|19) How do you want the display to take information from the user?|
+|---------------------|
+|It should take information from button fixed so that information is set manually.|
 
-I want heat sealers cum wrapper cutter.
+|20) Do you want any sensor to detect the presence of any chocolate?|
+|--------------------|
+|Yes because we don't want any wastage of wrapping material.|
 
-18) Do you want any display?
-
-Yes there should be display to show number of chocolates wrapped and it should also show date and time.
-
-19) How do you want the display to take information from the user?
-
-It should take information from button fixed so that information is set manually.
-
-20) Do you want any sensor to detect the presence of any chocolate?
-
-Yes because we don't want any wastage of wrapping material.
-
-21) Should there be any indication when the machine is overheated?
-
-Yes there should be a alarm sound with red coloured LED glowing.
+|21) Should there be any indication when the machine is overheated?|
+|----------------------|
+|Yes there should be a alarm sound with red coloured LED glowing.|
 
 ## List of objectives, constraints, and functions
 
