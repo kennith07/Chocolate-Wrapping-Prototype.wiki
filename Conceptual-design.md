@@ -27,7 +27,7 @@
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Functional%20Tree.png)
 
 ## Glass Box Representation
-
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Glass%20Box.png)
 
 
 
