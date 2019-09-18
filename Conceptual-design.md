@@ -29,6 +29,16 @@
 ## Glass Box Representation
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Glass%20Box.png)
 
+## Morphological Chart
+
+|SI.NO.|Functions / Sub-Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|-------|----------------------------------|-------|--------|---------|---------|
+|**01.**|**Indication**|Light|Beep|Vibrate|General Alarm|
+|**02.**|**Input of Chocolate**|Wedge|Conveyor Belt|Free Fall|Spring|
+|**03.**|**Sense**|IR Sensor|Thermo couple|Smoke Sensor|Proximity Sensor|
+|**04.**|**Sealing**|Fixed Sealers|Movable Sealers|Induction Sealing|Ultrasonic Sealing|
+|**05.**|**Display**|LCD|LED|Organic LED|Digital Light Processing Display|
+|**06.**|**Emergency Alert**|Light|Beep|Vibrate|General Alarm|
 
 
 
