@@ -24,6 +24,9 @@
 |10.|When Machine is Overheated it Should Beep and Glow Red LED|
 
 ## Function Tree
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Functional%20Tree.png)
+
+## Glass Box Representation
 
 
 
