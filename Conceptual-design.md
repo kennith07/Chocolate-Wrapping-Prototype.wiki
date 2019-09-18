@@ -48,6 +48,7 @@ By using Light, Beep, IR sensor, Temperature Sensor, Conveyor Belt, Fixed Sealer
 ## Concept Design-2
 By using 
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Anil.jpg)
 
 
 
