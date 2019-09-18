@@ -50,7 +50,10 @@ By using
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Anil.jpg)
 
+## Concept Design-3
+By using
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Ishfaaq.jpg)
 
 
 
