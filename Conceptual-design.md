@@ -63,5 +63,5 @@ By using beep, conveyor belt, temperature sensor, fixed sealers, LED display & l
 
 ## Concept design-5
 By using Shrink sealers,IR sensor, Temperature Sensor, Conveyor belt, LED Display & Light, Beep from morphological chart.
-
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Kennith_1.jpg)
 
