@@ -32,6 +32,8 @@
 |- Score|-6|-6|0|-19|-19|
 |Total(+ Score + (-Score))|22|15|0|-3|-2|
 
+## The best concept design selected for our need statement is _Design-1_
+
 
 
 
