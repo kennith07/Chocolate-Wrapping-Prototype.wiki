@@ -53,7 +53,7 @@ By using vibration, conveyor belt, IR sensor, fixed sealers, LED display, vibrat
 ## Concept Design-3
 By using light, free fall, IR sensor, fixed and movable sealers, LED display, general alarm, temperature sensor from morphological chart.
 
-![](https://github.com/kennith07/chocolate-making-machine/blob/master/Ishfaaq.jpg)
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Ishfaaq%20(1).jpg)
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Ishfaaq%201.jpg)
 
 ## Concept Design-4
