@@ -38,11 +38,27 @@
 
 |Design idea no.-1|Objective|Score given|Justifications|
 |-----------------|---------|-----------|--------------|
-||**Semi-Automatic**|
-||**Bar Wrapping**|
-|**01.**|**Portable**|
-||**With sensors**|
-||**Switch as main Operators**|
+||**Semi-Automatic**|09|The chocolate is fed manually into the machine and also in initial step the wrapper is set manually into the heat sealers|
+||**Bar Wrapping**|14|It specifically made to wrap bar chocolates|
+|**01.**|**Portable**|-6|Since it contains heat sealers etc. the machine becomes bit heavy to be portable|
+||**With sensors**|05|This design has good enough space to fit in sensors and its circuits|
+||**Switch as main Operators**|00|It is normal When compared to the datum as it also contains switches|
+
+|Design idea no.-2|Objective|Score given|Justifications|
+|-----------------|---------|-----------|--------------|
+||**Semi-Automatic**|09|The chocolate is fed manually on the conveyor belt|
+||**Bar wrapping**|07|It is not specifically bar wrapping, it can also wrap oval shaped etc.|
+|**02.**|**Portable**|-6|As the machine is made of stainless steel etc. it becomes heavy and difficult to move|
+||**With sensors**|05|Sufficient space to place sensors and can hold more number of sensors|
+||**Switch as main operators**|00|No difference in switch system when compared to datum|
+
+|Design idea no.-3|Objective|Score given|Justification|
+|-----------------|---------|-----------|-------------|
+||**Semi-Automatic**|-|-|
+||**Bar wrapping**|-|-|
+|**03.**|**Portable**|-|-|
+||**With sensors**|-|-|
+||**Switch as main operators**|-|-|
 
 
 
