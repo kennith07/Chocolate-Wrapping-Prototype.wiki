@@ -24,16 +24,25 @@
 |Objectives|Design-1|Design-2|Design-3|Design-4|Design-5|
 |---------|---------|--------|---------|-------|--------|
 |**Semi-Automatic**|+|+|Datum|+|+|
-|Bar wrapping|++|+|Datum|+|--|
-|Portable|-|-|Datum|--|+|
-|With sensors|+|+|Datum|--|-|
-|Switch as main operators|0|0|Datum|-|+|
+|**Bar wrapping**|++|+|Datum|+|--|
+|**Portable**|-|-|Datum|--|+|
+|**With sensors**|+|+|Datum|--|-|
+|**Switch as main operators**|0|0|Datum|-|+|
 |+ Score|28|21|0|16|17|
 |- Score|-6|-6|0|-19|-19|
 |Total(+ Score + (-Score))|22|15|0|-3|-2|
 
 ## The best concept design selected for our need statement is _Design-1_
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Kennith_2.jpg)
+## Justifications
+
+|Design idea no.-1|Objective|Score given|Justifications|
+|-----------------|---------|-----------|--------------|
+||**Semi-Automatic**|
+||**Bar Wrapping**|
+|**01.**|**Portable**|
+||**With sensors**|
+||**Switch as main Operators**|
 
 
 
