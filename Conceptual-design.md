@@ -48,7 +48,7 @@ By using Light, Beep, IR sensor, Temperature Sensor, Conveyor Belt, Fixed Sealer
 ## Concept Design-2
 By using vibration, conveyor belt, IR sensor, fixed sealers, LED display, vibration alert, temperature sensor from morphological chart.
 
-![](https://github.com/kennith07/chocolate-making-machine/blob/master/Anil.jpg)
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/anil.jpg)
 
 ## Concept Design-3
 By using light, free fall, IR sensor, fixed and movable sealers, LED display, general alarm, temperature sensor from morphological chart.
