@@ -59,7 +59,7 @@ By using light, free fall, IR sensor, fixed and movable sealers, LED display, ge
 ## Concept Design-4
 By using beep, conveyor belt, temperature sensor, fixed sealers, LED display & light from morphological chart.
 
-![](https://github.com/kennith07/chocolate-making-machine/blob/master/Pratheek.jpg)
+
 
 ## Concept design-5
 By using Shrink sealers,IR sensor, Temperature Sensor, Conveyor belt, LED Display & Light, Beep from morphological chart.
