@@ -79,6 +79,17 @@
 # Clustering of Sub-Functions and Functions into sub-systems in Functional Tree
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Subsystems.png)
 
+# Identified List of Sub-systems
+
+|SI.no.|Sub-systems|
+|------|-----------|
+|01.|Indication Sub-System|
+|02.|Conveyor Sub-System|
+|03.|Sensing Sub-System|
+|04.|Sealing Sub-System|
+|05.|Display Sub-System|
+|06.|Emergency Sub-System|
+
 ## Sub-system hierarchy 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Subsystems%20hierarchy%20ppt.png)
 
