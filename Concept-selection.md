@@ -76,6 +76,9 @@
 ||**With sensors**|-05|If the hot air leaks out there are good chances that the sensors might get affected|
 ||**Switch as main operators**|00|The switch system is same as datum|
 
+# Clustering of Sub-Functions and Functions into sub-systems in Functional Tree
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Subsystems.png)
+
 
 
 
