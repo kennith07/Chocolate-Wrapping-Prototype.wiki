@@ -94,6 +94,10 @@
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Subsystems%20hierarchy%20ppt.png)
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Subsystems%20hierarchy.png)
 
+# Functional Tree vs Component hierarchy
+
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Component%20hierarchy.png)
+
 # System interaction details Table 
 ||Indication||
 |-|----------|-|
@@ -129,6 +133,13 @@
 |01.||Displays number of chocolates wrapped|
 |02.|Enters date and time in initial stages|Displays date and time|
 |03.|Sees date, time and number of chocolates wrapped||
+
+||Emergency alert||
+|-|----|-|
+|**Steps**|**User Action**|**System Behaviour**|
+|01.||Emergency beep alert is sounded if temperature exceeds certain safety temperature|
+|02.|The user switches off the machine||
+
 
 
 
