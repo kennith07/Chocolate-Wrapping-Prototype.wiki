@@ -79,6 +79,9 @@
 # Clustering of Sub-Functions and Functions into sub-systems in Functional Tree
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Subsystems.png)
 
+## Sub-system hierarchy 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Subsystems%20hierarchy%20ppt.png)
+
 
 
 
