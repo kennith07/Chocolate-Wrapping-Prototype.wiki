@@ -105,6 +105,32 @@
 |05.||Sound indication by the machine that there is no wrapping material|
 |06.|Inserts Wrapping role and adjusts it|Sound indication by the machine stops|
 
+||Input of Chocolate||
+|-|-----------------|-|
+|**Steps**|**User Action**|**System Behaviour**|
+|01.|Place the chocolate on the conveyor belt|The conveyor belt takes the chocolate along with it towards heat sealers|
+
+||Sensing||
+|-|-----|-|
+|**Steps**|**User Action**|**System Behaviour**|
+|01.||Detects the presence of chocolate|
+|02.||Counts the number of chocolate|
+
+||Sealing||
+|-|-----|-|
+|**Steps**|**User Action**|**System Behaviour**|
+|01.||The heat sealers seal the lower part of chocolate along with moving conveyor|
+|02.||The heat sealers cum cutters seals the edges of chocolate wrapper and separates two chocolates|
+|03.|Collects chocolate||
+
+||Display||
+|-|-----|-|
+|**Steps**|**User Action**|**System Behaviour**|
+|01.||Displays number of chocolates wrapped|
+|02.|Enters date and time in initial stages|Displays date and time|
+|03.|Sees date, time and number of chocolates wrapped||
+
+
 
 
 
