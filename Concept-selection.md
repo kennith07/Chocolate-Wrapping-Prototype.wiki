@@ -94,6 +94,19 @@
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Subsystems%20hierarchy%20ppt.png)
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Subsystems%20hierarchy.png)
 
+# System interaction details Table 
+||Indication||
+|-|----------|-|
+|**Steps**|**User Action**|**System Behaviour**|
+|01.|Connect the plug of the machine to energy source||
+|02.|Switch ON the machine|The green coloured LED Starts Glowing|
+|03.||The conveyor belt starts moving|
+|04.||Heat sealers starts heating|
+|05.||Sound indication by the machine that there is no wrapping material|
+|06.|Inserts Wrapping role and adjusts it|Sound indication by the machine stops|
+
+
+
 
 
 
