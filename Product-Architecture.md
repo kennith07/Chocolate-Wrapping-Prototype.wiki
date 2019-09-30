@@ -1,4 +1,4 @@
-# Concept selection
+# Product Architecture
 ## Prioritised objective list
 
 |SI.NO.|Objectives|
@@ -77,7 +77,7 @@
 ||**Switch as main operators**|00|The switch system is same as datum|
 
 # Clustering of Sub-Functions and Functions into sub-systems in Functional Tree
-![](https://github.com/kennith07/chocolate-making-machine/blob/master/Subsystems.png)
+
 
 # Identified List of Sub-systems
 
@@ -91,8 +91,6 @@
 |06.|Emergency Sub-System|
 
 ## Sub-system hierarchy 
-![](https://github.com/kennith07/chocolate-making-machine/blob/master/Subsystems%20hierarchy%20ppt.png)
-![](https://github.com/kennith07/chocolate-making-machine/blob/master/Subsystems%20hierarchy.png)
 
 # Functional Tree vs Component hierarchy
 
