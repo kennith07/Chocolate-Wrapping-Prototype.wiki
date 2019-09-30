@@ -77,18 +77,17 @@
 ||**Switch as main operators**|00|The switch system is same as datum|
 
 # Clustering of Sub-Functions and Functions into sub-systems in Functional Tree
-
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Sub-Systems.png)
 
 # Identified List of Sub-systems
 
 |SI.no.|Sub-systems|
 |------|-----------|
-|01.|Indication Sub-System|
+|01.|Sensor Sub-System|
 |02.|Conveyor Sub-System|
-|03.|Sensing Sub-System|
-|04.|Sealing Sub-System|
-|05.|Display Sub-System|
-|06.|Emergency Sub-System|
+|03.|Sealing Sub-System|
+|04.|Display Sub-System|
+|05.|Body Sub-System|
 
 ## Sub-system hierarchy 
 
