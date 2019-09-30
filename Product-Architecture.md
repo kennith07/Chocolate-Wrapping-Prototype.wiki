@@ -90,6 +90,7 @@
 |05.|Body Sub-System|
 
 ## Sub-system hierarchy 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Sub-System%20hierarchy.png)
 
 # Functional Tree vs Component hierarchy
 
