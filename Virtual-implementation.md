@@ -16,5 +16,5 @@
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/flow%20chart.png)
 
 ## Bill of materials
-
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/BOM.png)
 
