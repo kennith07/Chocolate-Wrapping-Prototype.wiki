@@ -13,6 +13,8 @@
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(10).png)
 
 ## Flow chart
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/flow%20chart.png)
 
+## Bill of materials
 
 
