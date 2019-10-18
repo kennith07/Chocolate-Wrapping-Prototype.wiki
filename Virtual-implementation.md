@@ -32,3 +32,5 @@
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/ae3fa53e-e9d5-4971-bb14-a05ccdce82e9.jpg)
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/af3a7cce-4918-44f0-b6de-f5e4e09f1f33.jpg)
+
