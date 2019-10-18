@@ -6,3 +6,5 @@
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(7).png)
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(6).png)
+
