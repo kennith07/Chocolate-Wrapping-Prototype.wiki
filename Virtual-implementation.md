@@ -18,3 +18,7 @@
 ## Bill of materials
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/BOM.png)
 
+# Display subsystem (by Anil)
+
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/0cea3d62-f8ba-4e4d-9ed3-cffa974db241.jpg)
+
