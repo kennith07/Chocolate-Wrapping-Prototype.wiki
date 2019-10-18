@@ -10,5 +10,9 @@
 
 # Sensing subsystem (by kennith)
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(10).png)
+
+## Flow chart
+
 
 
