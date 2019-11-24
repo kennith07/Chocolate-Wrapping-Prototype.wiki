@@ -45,11 +45,5 @@
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(27).png)
 
 # Assembly
-![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(15).png)
-
-![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(16).png)
-
-![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(17).png)
-
-![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(18).png)
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(28).png)
 
