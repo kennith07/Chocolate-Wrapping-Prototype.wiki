@@ -53,3 +53,5 @@
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(31).png)
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(32).png)
+
