@@ -1,3 +1,5 @@
 # SPRINT 1
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Sprint-1-1.jpg)
+
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Sprint-1-2.jpg)
