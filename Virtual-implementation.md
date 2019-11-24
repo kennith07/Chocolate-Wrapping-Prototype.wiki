@@ -40,6 +40,8 @@
 # Conveyor subsystem
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(25).png)
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(26).png)
+
 # Assembly
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(15).png)
 
