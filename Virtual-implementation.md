@@ -49,3 +49,5 @@
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(29).png)
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(30).png)
+
