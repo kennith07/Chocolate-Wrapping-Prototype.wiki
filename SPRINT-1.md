@@ -5,3 +5,5 @@
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Sprint-1-2.jpg)
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Sprint-1-3.jpg)
+
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Sprint-1-4.jpg)
