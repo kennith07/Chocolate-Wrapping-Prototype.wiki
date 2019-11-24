@@ -1,6 +1,6 @@
 # Virtual implementation
 # Body subsystem(by kennith)
-
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(34).png)
 
 # Sensing subsystem (by kennith)
 
