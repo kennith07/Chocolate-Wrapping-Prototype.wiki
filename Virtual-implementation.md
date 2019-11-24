@@ -34,6 +34,9 @@
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/af3a7cce-4918-44f0-b6de-f5e4e09f1f33.jpg)
 
+# Sealing subsystem
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(34).png)
+
 # Assembly
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(15).png)
 
