@@ -6,6 +6,8 @@
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(36).png)
 
+![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(35).png)
+
 # Sensing subsystem (by kennith)
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(10).png)
