@@ -14,3 +14,7 @@ _We put the rubber belt on the rollers to make it a conveyor and at one end we p
 # OVERALL DEVELOPMENT
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Sprint-2-2.jpg)
+
+# FUNCTIONALITY TEST REPORT
+
+_We tested it using a 12 V battery it worked as per expectations._
