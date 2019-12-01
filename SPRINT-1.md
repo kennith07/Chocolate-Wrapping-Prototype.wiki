@@ -1,5 +1,10 @@
 # SPRINT 1
 
+# BODY SUBSYSTEM
+
+_Assembling of 4 mm acrylic sheets to build the base;_
+_And attaching the 10 mm foam sheet to acrylic to build the housing of micro-processors,etc._
+
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Sprint-1-1.jpg)
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Sprint-1-2.jpg)
