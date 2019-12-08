@@ -12,6 +12,8 @@ _3. M8 screws_
 
 _4. 10 mm PVC pipe_
 
+_5. 30 RPM DC motor_
+
 # Building phase
 
 _We took a long rubber tube cut it and stretched it nicely for few hours._
