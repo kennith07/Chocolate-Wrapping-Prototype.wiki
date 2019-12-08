@@ -59,5 +59,5 @@
 
 # MOTOR SIZING AND BATTERY SIZING
 
-! [](https://github.com/kennith07/Chocolate-Wrapping-Prototype/blob/master/IMG_20191208_232115.jpg) 
+![](https://github.com/kennith07/Chocolate-Wrapping-Prototype/blob/master/IMG_20191208_232115.jpg) 
 
