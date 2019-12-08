@@ -2,6 +2,20 @@
 
 # BODY SUBSYSTEM
 
+# Components used
+
+_1. 4 mm acrylic sheet_
+
+_2. 10 mm foam sheet_
+
+_3. PVC Pipes_
+
+_4. Screws and nuts_
+
+_5. Nylon rod_ 
+
+# Building phase
+
 _Assembling of 4 mm acrylic sheets to build the base;_
 _And attaching the 10 mm foam sheet to acrylic to build the housing of micro-processors,etc._
 
