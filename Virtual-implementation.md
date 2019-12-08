@@ -57,3 +57,7 @@
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Screenshot%20(33).png)
 
+# MOTOR SIZING AND BATTERY SIZING
+
+! [](https://github.com/kennith07/Chocolate-Wrapping-Prototype/blob/master/IMG_20191208_232115.jpg) 
+
