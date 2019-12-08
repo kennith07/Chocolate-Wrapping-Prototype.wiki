@@ -2,6 +2,18 @@
 
 # CONVEYOR SUBSYSTEM
 
+# components used
+
+_1. Rubber tube_
+
+_2. PVC pipes (20 mm)_
+
+_3. M8 screws_
+
+_4. 10 mm PVC pipe_
+
+# Building phase
+
 _We took a long rubber tube cut it and stretched it nicely for few hours._
 
 _We prepared rollers using nylon rod and PVC pipes and fixed it to acrylic sheet using screws._
