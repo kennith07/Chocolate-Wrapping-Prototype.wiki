@@ -1,5 +1,21 @@
 # SPRINT 4
 
+# COMPONENTS USED
+
+1. Arduino
+
+2. 2 channel relay
+
+3. IR sensor
+
+4. Power jack
+
+5. Male to male wire
+
+6. Male to female wire
+
+7. Female to female wire
+
 # SENSOR SUBSYSTEM
 
     void setup() {
