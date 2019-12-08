@@ -1,5 +1,16 @@
 # SPRINT 3
 
+# COMPONENTS USED
+1. wood
+
+2. Nichrome wire
+
+3. Hinge
+
+4. Screws
+
+# BUILDING PHASE
+
 _We took a piece of wood and modified it as per requirements and wound it with nichrome wire which has resistivity of 1.5 x 10 to the power of -6.Further we fixed it to acrylic using screws._
 
 ![](https://github.com/kennith07/chocolate-making-machine/blob/master/Sprint-3-1.jpg)
