@@ -91,7 +91,7 @@
 |01.|Semi-Automatic|Size should be 1ftx1ftx2ft|Sound indication on exhaustion on wrapping material|
 |02.|Bar chocolate wrapping|Should be manufactured within 5000|Led bulb should be on when machine is on|
 |03.|Portable|Thickness of wrapping material should be within 7-8 micron|The chocolates should move with the help of conveyor belt|
-|04.|with sensors|Machine should be manufactured with acrylic sheet| There should be display to show number of chocolates wrapped, date and time |
+|04.|with sensors|Machine should be manufactured with stainless steel| There should be display to show number of chocolates wrapped, date and time |
 |05.|Switch system|Speed of wrapping should be 5 chocolates per minute| The display should take information from the buttons that are fixed for display |
 |06.||Size of chocolate to be wrapped is 8 cm x 1 cm x 0.3 cm||
 |07.||Machine should be less than 10 kg| The machine should have heat sealers cum cutters to seal, cut and seperate two chocolates |
